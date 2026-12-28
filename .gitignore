@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+# runtime artifacts (may contain personal data) — never commit
+shots/
+pulled/
+*.log
+*.log.*
+*.status
+*.done
+*.part
+*.xml
+*_result.txt
+known_shots.txt
+# downloaded third-party tools
+scrcpy-app/
+dl-scrcpy/
