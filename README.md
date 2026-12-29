@@ -13,6 +13,21 @@ climbs a small ladder from "black screen" to full control.
 > Claude Opus 4.8** during a live troubleshooting session, driving a real broken
 > phone step by step.
 
+## Easiest path first — and what this repo is actually for
+
+If you know the owner's account, **try the cloud first**. Data that was synced
+— notes, contacts, calendar, sometimes photos — is often already readable from
+any browser via the owner's **Xiaomi / Mi Cloud** (or **Google**) account, with
+no cable and no access to the device at all. For that data it is the fastest
+route by far.
+
+But it is usually not enough. In the original case the **notes** were in fact
+recovered through the Mi account — yet the **photos and videos (~16 GB) were not
+all in any cloud**, and came off the phone only through the USB → ADB method
+below. Pulling the complete on-device media library, and anything that was never
+synced, is exactly what this toolkit is for. Use the cloud for synced data; use
+this repo when you need the device itself.
+
 ## The idea (the ladder)
 
 1. **Is the phone even alive?** A dead screen doesn't mean a dead phone. Plugged
