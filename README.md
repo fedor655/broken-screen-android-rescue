@@ -1,5 +1,7 @@
 # broken-screen-android-rescue
 
+> К сожалению, этого описания пока нет на русском. Его можно перевести самостоятельно, например встроенным переводчиком браузера.
+
 Access and recover data from an Android phone whose **screen is completely dead**
 — over a USB cable, **without root** and **without USB debugging being enabled
 beforehand**.
